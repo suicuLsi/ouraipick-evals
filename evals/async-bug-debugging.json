@@ -1,0 +1,14 @@
+{
+  "id": "async-bug-debugging",
+  "category": "coding",
+  "ouraipickUrl": "https://ouraipick.com/task/async-bug-debugging",
+  "failureMode": "Low-effort models patch only loading spinners without cancelling or guarding stale out-of-order async responses.",
+  "prompt": "Fix the stale-response race condition in this React search effect so an older slow request never overwrites a newer query. Return only the corrected useEffect block:\n\nuseEffect(() => {\n  if (!query) return;\n  fetch('/api/search?q=' + encodeURIComponent(query))\n    .then(r => r.json())\n    .then(data => setResults(data.items));\n}, [query]);",
+  "checks": {
+    "description": "Must use AbortController (with signal + cleanup abort()) or monotonic requestId/cancelled flag to discard stale responses.",
+    "mustContainRegex": [
+      "AbortController|cancelled|requestId|latest",
+      "return\\s*\\(\\)\\s*=>"
+    ]
+  }
+}

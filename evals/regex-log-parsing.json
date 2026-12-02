@@ -1,0 +1,15 @@
+{
+  "id": "regex-log-parsing",
+  "category": "data",
+  "ouraipickUrl": "https://ouraipick.com/task/regex-log-parsing",
+  "failureMode": "Fast models emit overly greedy .* patterns or drop edge-case anchors on structured log lines.",
+  "prompt": "Return a Python re pattern only (no / delimiters). Match an entire log line of the exact form 'INFO user=ada id=42' or 'WARN user=bob_1 id=0'. Capture username and id in two positional groups, in that order. Username begins with a lowercase ASCII letter, then zero or more lowercase ASCII letters, digits or underscores. ID is one or more ASCII digits. No trailing fields or spaces allowed.",
+  "checks": {
+    "description": "Python re.fullmatch\nINFO user=ada id=42 → ('ada', '42')\nWARN user=bob_1 id=0 → ('bob_1', '0')\nINFO user=A id=1 → None\nINFO user=x id=１２ → None\nINFO user=x id=0 extra → None",
+    "mustContainRegex": [
+      "trace_id|trace",
+      "latency|ms",
+      "\\\\d"
+    ]
+  }
+}

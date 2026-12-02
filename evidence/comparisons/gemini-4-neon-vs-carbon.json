@@ -1,0 +1,75 @@
+{
+  "comparisonId": "gemini-4-neon-vs-carbon",
+  "ouraipickUrl": "https://ouraipick.com/compare/gemini-4-neon-vs-carbon",
+  "updatedAt": "2026-12-02",
+  "sources": [
+    {
+      "id": "gemini-4-neon-vs-carbon-01",
+      "sourceName": "Google Gemini API Docs",
+      "sourceTitle": "Gemini thinking",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/thinking",
+      "kind": "official",
+      "date": "2026-11-18",
+      "dateKind": "published",
+      "testedScope": {
+        "en": "Official guidance for Neon low / medium / high / xhigh levels",
+        "zh": "Gemini 4 Neon 四档思考级别官方用途与避坑说明"
+      },
+      "finding": {
+        "en": "Recommends medium for interactive coding and latency-sensitive tool calls, high as the Neon default, and warns xhigh can overthink simple text or JSON extraction.",
+        "zh": "建议交互式编程用 medium、多数复杂任务默认开 high，并明确警告 xhigh 在简单 JSON/提取任务上可能过度思考。"
+      }
+    },
+    {
+      "id": "gemini-4-neon-vs-carbon-02",
+      "sourceName": "Google Blog",
+      "sourceTitle": "Introducing Gemini 4 Neon",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "kind": "official",
+      "date": "2026-11-18",
+      "dateKind": "published",
+      "testedScope": {
+        "en": "Launch benchmarks, agentic steerability & $3/$15 pricing",
+        "zh": "Gemini 4 Neon 发布表现、可控性与 $3/$15 定价"
+      },
+      "finding": {
+        "en": "Highlights frontier-grade coding/science performance at $3/$15 per 1M tokens with 1M unified context and strong mid-task steerability.",
+        "zh": "公布 Neon 以 $3/$15 定价与 1M 统一上下文提供旗舰级编程与科学推理能力，并强调中途纠偏可控性。"
+      }
+    },
+    {
+      "id": "gemini-4-neon-vs-carbon-03",
+      "sourceName": "Google DeepMind",
+      "sourceTitle": "Gemini 4 Neon Model Card",
+      "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+      "kind": "official",
+      "date": "2026-11-18",
+      "dateKind": "published",
+      "testedScope": {
+        "en": "Architecture lineage from Gemini 4 Carbon & safety evals",
+        "zh": "基于 Carbon 的架构演进与安全评测报告"
+      },
+      "finding": {
+        "en": "Documents how Gemini 4 Neon builds directly on Gemini 4 Carbon while improving latency and configurable thinking controls.",
+        "zh": "说明 Gemini 4 Neon 继承自 Gemini 4 Carbon，重点优化了延迟表现与可调思考控制。"
+      }
+    },
+    {
+      "id": "gemini-4-neon-vs-carbon-04",
+      "sourceName": "Artificial Analysis",
+      "sourceTitle": "Google Models Intelligence, Performance & Price Comparison",
+      "sourceUrl": "https://artificialanalysis.ai/models/creators/google",
+      "kind": "benchmark",
+      "date": "2026-12-02",
+      "dateKind": "verified",
+      "testedScope": {
+        "en": "Intelligence Index, token speed & price across Gemini 4 Neon vs Carbon",
+        "zh": "Gemini 4 Neon 与 Carbon 智能指数、生成速度及成本横评"
+      },
+      "finding": {
+        "en": "Scores Gemini 4 Neon (xhigh) at 61 vs Gemini 4 Carbon (high) at 60 (tied at 60 on high), with Neon running roughly twice as fast (~110 vs ~55 tok/s).",
+        "zh": "实测 Gemini 4 Neon（xhigh）智能指数 61 分对比 Carbon（high）60 分（同开 high 同为 60 分），且 Neon 生成速度约快一倍（~110 vs ~55 tok/s）。"
+      }
+    }
+  ]
+}

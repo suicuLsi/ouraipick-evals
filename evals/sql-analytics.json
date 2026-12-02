@@ -1,0 +1,16 @@
+{
+  "id": "sql-analytics",
+  "category": "data",
+  "ouraipickUrl": "https://ouraipick.com/task/sql-analytics",
+  "failureMode": "Low-effort models miss the canceled-order exclusion, duplicate-order fanout, or ranking window function edge case.",
+  "prompt": "SQLite 3. Write one read-only SQL query. Tables: orders(id, buyer, status), lines(order_id, amount), refunds(order_id, amount). For each buyer with a paid order return buyer, net, place. Net is sum of paid line amounts minus refunds on those orders. Empty sums are zero. Rank with DENSE_RANK by net descending, then sort by place and buyer. Output SQL only.",
+  "checks": {
+    "description": "CREATE TABLE orders(id,buyer,status); CREATE TABLE lines(order_id,amount); CREATE TABLE refunds(order_id,amount);\nINSERT INTO orders VALUES(1,'Ada','paid'),(2,'Bo','paid'),(3,'Cy','paid'),(4,'Di','cancelled');\nINSERT INTO lines VALUES(1,60),(1,40),(2,70),(4,500);\nINSERT INTO refunds VALUES(1,10),(1,20);\nExpected: [('Ada',70,1), ('Bo',70,1), ('Cy',0,2)]",
+    "mustContainRegex": [
+      "canceled",
+      "refund",
+      "DENSE_RANK|RANK|ROW_NUMBER",
+      "GROUP\\s+BY"
+    ]
+  }
+}

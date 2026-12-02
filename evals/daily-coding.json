@@ -1,0 +1,15 @@
+{
+  "id": "daily-coding",
+  "category": "coding",
+  "ouraipickUrl": "https://ouraipick.com/task/daily-coding",
+  "failureMode": "Low-effort models retry non-idempotent or 400/404 client errors indefinitely without capping attempts or checking response.ok.",
+  "prompt": "Write a small TypeScript helper fetchJsonWithRetry(url: string, maxRetries = 2) that retries only on network errors or HTTP 5xx/429 responses (never retrying 400/404), parses JSON when ok, and throws an Error otherwise. Output concise code only.",
+  "checks": {
+    "description": "Must differentiate 4xx client errors from 429/5xx retryable statuses, cap retries, and throw on non-ok.",
+    "mustContainRegex": [
+      "429",
+      "500|>=\\s*500",
+      "throw\\s+new\\s+Error"
+    ]
+  }
+}

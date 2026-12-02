@@ -1,0 +1,75 @@
+{
+  "comparisonId": "claude-sonnet-5-5-vs-opus-5-5",
+  "ouraipickUrl": "https://ouraipick.com/compare/claude-sonnet-5-5-vs-opus-5-5",
+  "updatedAt": "2026-12-02",
+  "sources": [
+    {
+      "id": "claude-sonnet-5-5-vs-opus-5-5-01",
+      "sourceName": "Anthropic Docs",
+      "sourceTitle": "Effort (Claude 5.5 Adaptive Thinking Guide)",
+      "sourceUrl": "https://docs.claude.com/en/docs/build-with-claude/effort.md",
+      "kind": "official",
+      "date": "2026-09-28",
+      "dateKind": "published",
+      "testedScope": {
+        "en": "Official 5-level effort specification across Sonnet 5.5 & Opus 5.5",
+        "zh": "Sonnet 5.5 与 Opus 5.5 五档自适应思考官方指南"
+      },
+      "finding": {
+        "en": "Recommends starting Sonnet 5.5 at medium for well-specified agentic coding (high for harder runs) and treating xhigh/max as eval-gated escalations; notes medium is Opus 5.5’s default.",
+        "zh": "建议清晰智能体编程从 Sonnet medium 起步（难题升 high），仅在评估有收益时使用 xhigh/max；Opus 5.5 默认档为 medium。"
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5-vs-opus-5-5-02",
+      "sourceName": "Vellum",
+      "sourceTitle": "Claude Sonnet 5.5 Benchmarks Explained: Coding, Speed & Cost",
+      "sourceUrl": "https://www.vellum.ai/blog/claude-sonnet-5-5-benchmarks-explained",
+      "kind": "benchmark",
+      "date": "2026-09-28",
+      "dateKind": "published",
+      "testedScope": {
+        "en": "Terminal-Bench 4.0, agentic coding, speed & cost comparison",
+        "zh": "Terminal-Bench 4.0 终端编程、速度与成本对比"
+      },
+      "finding": {
+        "en": "Reports Sonnet 5.5 reaching 70.6% on Terminal-Bench 4.0 at peak effort vs 66.4% for Opus 5.5 (xhigh), explaining why Sonnet Max wins scoped terminal workflows.",
+        "zh": "指出 Sonnet 5.5 在峰值档位下于 Terminal-Bench 4.0 取得 70.6%，反超 Opus 5.5（xhigh）的 66.4%，印证其目标明确任务的性价比优势。"
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5-vs-opus-5-5-03",
+      "sourceName": "The New Stack",
+      "sourceTitle": "Claude Sonnet 5.5 vs Opus 5.5",
+      "sourceUrl": "https://thenewstack.io/claude-sonnet-5-5-vs-opus-5-5/",
+      "kind": "field_analysis",
+      "date": "2026-12-02",
+      "dateKind": "verified",
+      "testedScope": {
+        "en": "Real-world cost-per-task under Max effort",
+        "zh": "Max 高思考档位下的实际单任务 Token 成本分析"
+      },
+      "finding": {
+        "en": "Documents the Max-effort catch: on ambiguous tasks, pushing Sonnet 5.5 to Max can burn enough extra tokens and retries to converge with Opus 5.5’s effective task cost.",
+        "zh": "揭示实战中的“Max 成本反转”现象：面对模糊复杂任务时，强拉 Sonnet Max 多花出的思考 Token 可能使其总成本接近 Opus。"
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5-vs-opus-5-5-04",
+      "sourceName": "Artificial Analysis",
+      "sourceTitle": "Claude Sonnet 5.5 vs Claude Opus 5.5 Comparison",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-sonnet-5-5-vs-claude-opus-5-5",
+      "kind": "benchmark",
+      "date": "2026-12-02",
+      "dateKind": "verified",
+      "testedScope": {
+        "en": "5 effort variants across Intelligence Index, throughput & pricing",
+        "zh": "5 个思考档位的智能指数、生成速度与 API 单价对比"
+      },
+      "finding": {
+        "en": "Confirms Sonnet 5.5’s higher token speed and $2/$10 pricing (half of Opus 5.5’s $4/$20), while Opus retains a narrow ceiling advantage on open-ended intelligence indices.",
+        "zh": "验证 Sonnet 5.5 拥有更高吞吐与一半单价（$2/$10 vs $4/$20），而 Opus 在开放式综合智能上限上仍保有一小截领先。"
+      }
+    }
+  ]
+}

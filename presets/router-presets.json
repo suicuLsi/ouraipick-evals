@@ -1,0 +1,1336 @@
+{
+  "schemaVersion": "2026-12-02",
+  "sourceUrl": "https://ouraipick.com",
+  "providers": [
+    {
+      "id": "openai",
+      "name": "ChatGPT",
+      "models": [
+        {
+          "id": "gpt-6-luna",
+          "name": "GPT-6 Luna",
+          "tier": "fast",
+          "efforts": [
+            "off",
+            "low",
+            "medium"
+          ],
+          "inputPer1M": "$0.10",
+          "outputPer1M": "$0.50"
+        },
+        {
+          "id": "gpt-6-1-terra",
+          "name": "GPT-6.1 Terra",
+          "tier": "fast",
+          "efforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "inputPer1M": "$1.00",
+          "outputPer1M": "$5.00"
+        },
+        {
+          "id": "gpt-6-2-sol",
+          "name": "GPT-6.2 Sol",
+          "tier": "balanced",
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "inputPer1M": "$2.00",
+          "outputPer1M": "$10.00"
+        },
+        {
+          "id": "gpt-6-2-astra",
+          "name": "GPT-6.2 Astra",
+          "tier": "frontier",
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max",
+            "ultra"
+          ],
+          "inputPer1M": "$8.00",
+          "outputPer1M": "$40.00"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "models": [
+        {
+          "id": "claude-haiku-5-5",
+          "name": "Claude Haiku 5.5",
+          "tier": "fast",
+          "efforts": [
+            "off",
+            "low",
+            "medium",
+            "high"
+          ],
+          "inputPer1M": "$0.10",
+          "outputPer1M": "$0.50"
+        },
+        {
+          "id": "claude-sonnet-5-5",
+          "name": "Claude Sonnet 5.5",
+          "tier": "balanced",
+          "efforts": [
+            "off",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "inputPer1M": "$2.00",
+          "outputPer1M": "$10.00"
+        },
+        {
+          "id": "claude-opus-5-5",
+          "name": "Claude Opus 5.5",
+          "tier": "frontier",
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "inputPer1M": "$4.00",
+          "outputPer1M": "$20.00"
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "models": [
+        {
+          "id": "gemini-4-hydrogen",
+          "name": "Gemini 4 Hydrogen",
+          "tier": "fast",
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "inputPer1M": "$1.50",
+          "outputPer1M": "$7.50"
+        },
+        {
+          "id": "gemini-4-neon",
+          "name": "Gemini 4 Neon",
+          "tier": "balanced",
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "inputPer1M": "$3.00",
+          "outputPer1M": "$15.00"
+        },
+        {
+          "id": "gemini-4-carbon",
+          "name": "Gemini 4 Carbon",
+          "tier": "frontier",
+          "efforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "inputPer1M": "$4.00",
+          "outputPer1M": "$20.00"
+        },
+        {
+          "id": "gemini-4-argon",
+          "name": "Gemini 4 Argon",
+          "tier": "frontier",
+          "efforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "inputPer1M": "$4.00",
+          "outputPer1M": "$20.00"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "resume-tailoring",
+      "category": "writing",
+      "title": {
+        "en": "Tailor resume bullet points to a target job description",
+        "zh": "对着招聘要求（JD）改写个人简历"
+      },
+      "url": "https://ouraipick.com/task/resume-tailoring",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "gpt-6-luna",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "claude-haiku-5-5",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-hydrogen",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "low"
+          }
+        }
+      }
+    },
+    {
+      "id": "long-pdf-synthesis",
+      "category": "research",
+      "title": {
+        "en": "Extract key numbers and conclusions from a 50+ page PDF",
+        "zh": "读几十页 PDF 研报 / 合同，提取核心结论与数据"
+      },
+      "url": "https://ouraipick.com/task/long-pdf-synthesis",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "xhigh"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "gemini-4-carbon",
+            "effort": "medium"
+          }
+        }
+      }
+    },
+    {
+      "id": "work-email-polish",
+      "category": "writing",
+      "title": {
+        "en": "Write a tactful work email, polite refusal or follow-up",
+        "zh": "润色得体的工作邮件、委婉拒绝与催办消息"
+      },
+      "url": "https://ouraipick.com/task/work-email-polish",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-luna",
+            "effort": "off"
+          },
+          "budget": {
+            "model": "gpt-6-luna",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-haiku-5-5",
+            "effort": "off"
+          },
+          "budget": {
+            "model": "claude-haiku-5-5",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "claude-sonnet-5-5",
+            "effort": "off"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "low"
+          }
+        }
+      }
+    },
+    {
+      "id": "travel-itinerary",
+      "category": "creative",
+      "title": {
+        "en": "Plan a multi-day travel itinerary with realistic transit & timing",
+        "zh": "规划多日自由行路线（顺路排程、交通衔接与避坑）"
+      },
+      "url": "https://ouraipick.com/task/travel-itinerary",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "xhigh"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-neon",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gemini-4-carbon",
+            "effort": "medium"
+          }
+        }
+      }
+    },
+    {
+      "id": "daily-coding",
+      "category": "coding",
+      "title": {
+        "en": "Daily feature coding & standard backend endpoints",
+        "zh": "日常写代码、页面功能与常规接口开发"
+      },
+      "url": "https://ouraipick.com/task/daily-coding",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "high"
+          }
+        }
+      }
+    },
+    {
+      "id": "tech-doc-translation",
+      "category": "writing",
+      "title": {
+        "en": "Natural translation for articles, docs & bilingual emails",
+        "zh": "中英长文、专业资料与双语邮件地道互译"
+      },
+      "url": "https://ouraipick.com/task/tech-doc-translation",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-luna",
+            "effort": "off"
+          },
+          "budget": {
+            "model": "gpt-6-luna",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-haiku-5-5",
+            "effort": "off"
+          },
+          "budget": {
+            "model": "claude-haiku-5-5",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "claude-sonnet-5-5",
+            "effort": "off"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "low"
+          }
+        }
+      }
+    },
+    {
+      "id": "social-copywriting",
+      "category": "creative",
+      "title": {
+        "en": "Brainstorm punchy titles, social posts & launch copy",
+        "zh": "起吸睛标题、社媒种草文案与产品亮点介绍"
+      },
+      "url": "https://ouraipick.com/task/social-copywriting",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "gpt-6-luna",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "off"
+          },
+          "budget": {
+            "model": "claude-haiku-5-5",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "low"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "low"
+          }
+        }
+      }
+    },
+    {
+      "id": "deep-research-brief",
+      "category": "research",
+      "title": {
+        "en": "Competitor teardown, pricing comparison & market brief",
+        "zh": "做竞品对比、市场调研与冷启动方案拆解"
+      },
+      "url": "https://ouraipick.com/task/deep-research-brief",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "xhigh"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-astra",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "high"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-carbon",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gemini-4-neon",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "gemini-4-carbon",
+            "effort": "high"
+          }
+        }
+      }
+    },
+    {
+      "id": "tough-conversation",
+      "category": "creative",
+      "title": {
+        "en": "Navigate tough conversations & untangle messy thoughts",
+        "zh": "高难度沟通、理清情绪内耗与温和表达建议"
+      },
+      "url": "https://ouraipick.com/task/tough-conversation",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "gpt-6-luna",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "low"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-neon",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          }
+        }
+      }
+    },
+    {
+      "id": "sql-analytics",
+      "category": "data",
+      "title": {
+        "en": "Multi-table SQL queries, net totals & rankings",
+        "zh": "写多表关联 SQL、算净额排名与复杂报表统计"
+      },
+      "url": "https://ouraipick.com/task/sql-analytics",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "gemini-4-argon",
+            "effort": "medium"
+          }
+        }
+      }
+    },
+    {
+      "id": "data-cleaning-script",
+      "category": "data",
+      "title": {
+        "en": "Clean messy Excel / CSV files & write Python scripts",
+        "zh": "处理混乱 Excel / CSV 表格与写批量处理脚本"
+      },
+      "url": "https://ouraipick.com/task/data-cleaning-script",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-luna",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gpt-6-luna",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-haiku-5-5",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "claude-haiku-5-5",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "claude-sonnet-5-5",
+            "effort": "low"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-hydrogen",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          }
+        }
+      }
+    },
+    {
+      "id": "api-docs-readme",
+      "category": "writing",
+      "title": {
+        "en": "Draft clear docs, READMEs & release changelogs",
+        "zh": "整理会议纪要、项目说明文档（README）与更新日志"
+      },
+      "url": "https://ouraipick.com/task/api-docs-readme",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "gpt-6-luna",
+            "effort": "off"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "off"
+          },
+          "budget": {
+            "model": "claude-haiku-5-5",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "claude-sonnet-5-5",
+            "effort": "low"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-hydrogen",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "low"
+          }
+        }
+      }
+    },
+    {
+      "id": "paper-code-explainer",
+      "category": "research",
+      "title": {
+        "en": "Break down dense papers or unfamiliar codebases",
+        "zh": "带读难懂的专业论文、陌生项目或新技术概念"
+      },
+      "url": "https://ouraipick.com/task/paper-code-explainer",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-astra",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-neon",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gemini-4-carbon",
+            "effort": "medium"
+          }
+        }
+      }
+    },
+    {
+      "id": "frontend-ui-build",
+      "category": "coding",
+      "title": {
+        "en": "Frontend UI components, responsive layout & CSS craft",
+        "zh": "做网页界面排版、响应式页面与前端组件"
+      },
+      "url": "https://ouraipick.com/task/frontend-ui-build",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "high"
+          }
+        }
+      }
+    },
+    {
+      "id": "async-bug-debugging",
+      "category": "coding",
+      "title": {
+        "en": "Complex bug & async race-condition debugging",
+        "zh": "排查诡异代码 Bug、偶发报错与异步卡死"
+      },
+      "url": "https://ouraipick.com/task/async-bug-debugging",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "xhigh"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "high"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-carbon",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gemini-4-neon",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "gemini-4-carbon",
+            "effort": "high"
+          }
+        }
+      }
+    },
+    {
+      "id": "regex-log-parsing",
+      "category": "data",
+      "title": {
+        "en": "Write strict regex patterns to extract structured fields",
+        "zh": "写正则表达式，精准提取文本或日志字段"
+      },
+      "url": "https://ouraipick.com/task/regex-log-parsing",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gpt-6-luna",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "claude-haiku-5-5",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-hydrogen",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          }
+        }
+      }
+    },
+    {
+      "id": "multi-file-refactor",
+      "category": "coding",
+      "title": {
+        "en": "Multi-file refactoring & legacy code migration",
+        "zh": "多文件代码重构、拆模块与升级框架版本"
+      },
+      "url": "https://ouraipick.com/task/multi-file-refactor",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-astra",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-opus-5-5",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-neon",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gemini-4-carbon",
+            "effort": "high"
+          }
+        }
+      }
+    },
+    {
+      "id": "unit-test-generation",
+      "category": "coding",
+      "title": {
+        "en": "Unit & integration test authoring with edge cases",
+        "zh": "补齐单元测试、集成测试与边界异常用例"
+      },
+      "url": "https://ouraipick.com/task/unit-test-generation",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gpt-6-luna",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "low"
+          },
+          "budget": {
+            "model": "claude-haiku-5-5",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-hydrogen",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          }
+        }
+      }
+    },
+    {
+      "id": "code-review-pr",
+      "category": "coding",
+      "title": {
+        "en": "PR code review, security & regression check",
+        "zh": "代码上线前自查（Code Review）与隐患扫描"
+      },
+      "url": "https://ouraipick.com/task/code-review-pr",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-astra",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "high"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-neon",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gemini-4-carbon",
+            "effort": "high"
+          }
+        }
+      }
+    },
+    {
+      "id": "agentic-coding-loop",
+      "category": "coding",
+      "title": {
+        "en": "Agentic coding & multi-step CLI / IDE tool loops",
+        "zh": "让 AI 自动改多处代码、跑测试与工具调用"
+      },
+      "url": "https://ouraipick.com/task/agentic-coding-loop",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-sol",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "low"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-sol",
+            "effort": "high"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-sonnet-5-5",
+            "effort": "medium"
+          },
+          "budget": {
+            "model": "claude-haiku-5-5",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-hydrogen",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gemini-4-hydrogen",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          }
+        }
+      }
+    },
+    {
+      "id": "system-architecture",
+      "category": "coding",
+      "title": {
+        "en": "System architecture, schema design & technical tradeoffs",
+        "zh": "技术方案选型、数据库表结构与系统架构设计"
+      },
+      "url": "https://ouraipick.com/task/system-architecture",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-astra",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "xhigh"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-astra",
+            "effort": "max"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-opus-5-5",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-carbon",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gemini-4-neon",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "gemini-4-argon",
+            "effort": "high"
+          }
+        }
+      }
+    },
+    {
+      "id": "parametric-cad-shader",
+      "category": "creative",
+      "title": {
+        "en": "Parametric CAD, 3D modeling scripts & shaders",
+        "zh": "写 3D 建模脚本（CAD / Blender）与视觉动效代码"
+      },
+      "url": "https://ouraipick.com/task/parametric-cad-shader",
+      "picks": {
+        "openai": {
+          "default": {
+            "model": "gpt-6-2-astra",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gpt-6-2-sol",
+            "effort": "xhigh"
+          },
+          "upgrade": {
+            "model": "gpt-6-2-astra",
+            "effort": "max"
+          }
+        },
+        "claude": {
+          "default": {
+            "model": "claude-opus-5-5",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "claude-sonnet-5-5",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "claude-opus-5-5",
+            "effort": "xhigh"
+          }
+        },
+        "gemini": {
+          "default": {
+            "model": "gemini-4-carbon",
+            "effort": "high"
+          },
+          "budget": {
+            "model": "gemini-4-argon",
+            "effort": "high"
+          },
+          "upgrade": {
+            "model": "gemini-4-carbon",
+            "effort": "high"
+          }
+        }
+      }
+    }
+  ]
+}

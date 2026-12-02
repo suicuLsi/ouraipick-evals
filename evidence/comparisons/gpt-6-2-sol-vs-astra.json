@@ -1,0 +1,92 @@
+{
+  "comparisonId": "gpt-6-2-sol-vs-astra",
+  "ouraipickUrl": "https://ouraipick.com/compare/gpt-6-2-sol-vs-astra",
+  "updatedAt": "2026-12-02",
+  "sources": [
+    {
+      "id": "gpt-6-2-sol-vs-astra-01",
+      "sourceName": "OpenAI API Docs",
+      "sourceTitle": "Reasoning models",
+      "sourceUrl": "https://developers.openai.com/api/docs/guides/reasoning.md",
+      "kind": "official",
+      "date": "2026-11-21",
+      "dateKind": "verified",
+      "testedScope": {
+        "en": "Official reasoning effort levels (low, high, xhigh)",
+        "zh": "官方推理强度分级建议（low / high / xhigh）"
+      },
+      "finding": {
+        "en": "Low favors speed and lower token use for execution coding and drafting; xhigh is reserved for deep research and long runs only when evals justify added latency and cost.",
+        "zh": "Low 偏重速度与低 Token 消耗，适合执行导向编程与起草；xhigh 仅建议用于实测收益明确的深度研究与长程任务。"
+      }
+    },
+    {
+      "id": "gpt-6-2-sol-vs-astra-02",
+      "sourceName": "OpenAI Deployment Safety",
+      "sourceTitle": "GPT-6.2 Astra & Sol System Card",
+      "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+      "kind": "official",
+      "date": "2026-11-17",
+      "dateKind": "published",
+      "testedScope": {
+        "en": "GPT-6.2 family release & capability boundaries",
+        "zh": "GPT-6.2 系列官方能力与安全边界说明"
+      },
+      "finding": {
+        "en": "Establishes GPT-6.2 Astra as the frontier reasoning tier (crossing AI self-improvement isolation thresholds) alongside GPT-6.2 Sol for broader high-throughput deployment.",
+        "zh": "明确 GPT-6.2 Astra 为旗舰高阶推理档位，而 GPT-6.2 Sol 面向高吞吐日常工程与内容任务。"
+      }
+    },
+    {
+      "id": "gpt-6-2-sol-vs-astra-03",
+      "sourceName": "Artificial Analysis",
+      "sourceTitle": "GPT-6.2 Sol vs GPT-6.2 Astra Comparison",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-2-sol-vs-gpt-6-2-astra",
+      "kind": "benchmark",
+      "date": "2026-12-02",
+      "dateKind": "verified",
+      "testedScope": {
+        "en": "5 effort variants per model across intelligence, speed & API cost",
+        "zh": "双模型各 5 个思考档位的智能指数、吞吐与价格对比"
+      },
+      "finding": {
+        "en": "Tracks Intelligence Index scaling across effort tiers alongside the 4× API price gap ($2/$10 for Sol vs $8/$40 for Astra).",
+        "zh": "定量对比两款模型随思考档位上升的智能分变化，以及 $2/$10 与 $8/$40 的 4 倍单价差。"
+      }
+    },
+    {
+      "id": "gpt-6-2-sol-vs-astra-04",
+      "sourceName": "Vals AI",
+      "sourceTitle": "GPT-6.2 Astra Benchmarks (Vals Index)",
+      "sourceUrl": "https://www.vals.ai/models/openai_gpt-6.2-astra",
+      "kind": "benchmark",
+      "date": "2026-12-02",
+      "dateKind": "verified",
+      "testedScope": {
+        "en": "18 Vals AI accuracy, cost & latency benchmarks",
+        "zh": "Vals AI 18 项准确度、成本与延迟基准测试"
+      },
+      "finding": {
+        "en": "Records 66.36% on the Vals Index across 18 real-world accuracy, cost, and latency benchmarks for GPT-6.2 Astra.",
+        "zh": "GPT-6.2 Astra 在覆盖准确度、成本与延迟的 18 项 Vals AI 基准中取得 66.36% 综合成绩。"
+      }
+    },
+    {
+      "id": "gpt-6-2-sol-vs-astra-05",
+      "sourceName": "OpenRouter",
+      "sourceTitle": "GPT-6.2 Sol API Pricing & Specs",
+      "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol",
+      "kind": "field_analysis",
+      "date": "2026-12-02",
+      "dateKind": "verified",
+      "testedScope": {
+        "en": "Live API pricing ($2/$10) & context specs",
+        "zh": "公开 API 计费（$2/$10）与上下文规格核验"
+      },
+      "finding": {
+        "en": "Confirms GPT-6.2 Sol’s $2/$10 per 1M token pricing and positioning below flagship Astra for everyday production workloads.",
+        "zh": "核验 GPT-6.2 Sol 维持 $2/$10 每百万 Token 定价，定位为低于 Astra 旗舰的日常生产主力。"
+      }
+    }
+  ]
+}

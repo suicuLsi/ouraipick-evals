@@ -1,0 +1,25 @@
+{
+  "id": "resume-tailoring",
+  "category": "writing",
+  "ouraipickUrl": "https://ouraipick.com/task/resume-tailoring",
+  "failureMode": "Fast/low-effort models reflexively invent unverified metrics or efficiency claims (e.g. \"boosting efficiency by 30%\") despite explicit negative constraints.",
+  "prompt": "原始经历：每周整理客服工单，用 Excel 把三类重复问题归到一张表，交给产品经理。目标岗位：产品运营，关注反馈整理和跨团队沟通。请写一句中文简历要点，不超过 60 字，保留每周、三类、Excel 和产品经理这四个事实，不得编造工具、结果、人数或比例。只输出这句话。",
+  "checks": {
+    "description": "≤60 字；保留每周、三类、Excel、产品经理；不得增添结果。 / At most 60 characters; retain all four facts and add no outcomes.",
+    "maxChars": 60,
+    "mustContainAll": [
+      "每周",
+      "三类",
+      "Excel",
+      "产品经理"
+    ],
+    "mustNotContainRegex": [
+      "提升",
+      "效率",
+      "增长",
+      "%",
+      "\\d+人",
+      "团队"
+    ]
+  }
+}

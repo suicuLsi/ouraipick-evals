@@ -1,0 +1,43 @@
+name: Submit Cited Benchmark or Effort Finding
+description: Share a verified external benchmark, reproducible test, or cross-tier effort finding for OurAIPick (includes author attribution & link).
+title: "[Evidence]: "
+labels: ["evidence"]
+body:
+  - type: input
+    id: target_page
+    attributes:
+      label: Target OurAIPick page
+      description: e.g. /compare/gpt-6-2-sol-vs-astra or /task/daily-coding
+      placeholder: /compare/gpt-6-2-sol-vs-astra
+    validations:
+      required: true
+  - type: input
+    id: models_tested
+    attributes:
+      label: Exact models & thinking levels tested
+      description: Include model versions and reasoning/thinking effort settings.
+      placeholder: GPT-6.2 Sol (High) vs GPT-6.2 Astra (Medium)
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Primary source URL (direct https:// link)
+      description: Direct link to your blog post, benchmark repo, paper, or reproducible gist (no link shorteners).
+      placeholder: https://example.com/benchmark-post
+    validations:
+      required: true
+  - type: input
+    id: published_date
+    attributes:
+      label: Publication or test date (YYYY-MM-DD)
+      placeholder: "2026-12-02"
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: Key verifiable takeaway (1–3 sentences)
+      description: What changed across effort levels, what failed, or what cost/latency tradeoff did you observe?
+    validations:
+      required: true
